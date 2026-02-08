@@ -21,4 +21,4 @@ I enjoy building real-world systems, APIs, and improving backend architecture.
 
 ### 📫 Connect with me
 - GitHub: https://github.com/PrachiAher9
-- LinkedIn: linkedin.com/in/prachi-aher-8936a1250
+- LinkedIn: linkedin.com/in/prachi-aher-8936a1250](https://www.linkedin.com/in/prachi-aher-8936a1250)
